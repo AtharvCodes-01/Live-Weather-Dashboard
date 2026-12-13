@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Weather Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>🌤️ Weather Dashboard</h1>
+            <p>Check live weather conditions around the world</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </section>
+
+        <!-- Message Section -->
+        <div id="message" class="message" role="status" aria-live="polite"></div>
+
+        <!-- Loading Section -->
+        <div id="loading" class="loading" hidden>
+            Loading weather data...
+        </div>
+
+        <!-- Current Weather -->
+        <section id="currentWeather" class="weather-card" hidden>
+
+            <div class="location">
+                <h2 id="cityName">City Name</h2>
+                <p id="date">Date</p>
+            </div>
+
+            <div class="weather-main">
+
+                <div class="temperature">
+                    <img id="weatherIcon" src="" alt="Weather condition">
+                    <h2 id="temperature">--°C</h2>
+                </div>
+
+                <p id="weatherDescription">Weather Condition</p>
+
+            </div>
+
+            <!-- Weather Details -->
+            <div class="weather-details">
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <h3>Feels Like</h3>
+                    <p id="feelsLike">--°C</p>
+                </div>
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <h3>Wind Speed</h3>
+                    <p id="windSpeed">-- km/h</p>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <h3>Pressure</h3>
+                    <p id="pressure">-- hPa</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Five Day Forecast -->
+        <section id="forecastSection" class="forecast-section" hidden>
+
+            <h2>5-Day Weather Forecast</h2>
+
+            <div id="forecastContainer" class="forecast-container">
+
+                <!-- Forecast cards will be added using JavaScript -->
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+    <p>© 2026 Live Weather Dashboard</p>
+    <p>Weather data provided by Open-Meteo</p>
+    </footer>
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
